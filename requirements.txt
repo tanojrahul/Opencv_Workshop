@@ -1,0 +1,32 @@
+# ================================================
+# OpenCV Image Processing Workshop - Requirements
+# ================================================
+
+# Core Libraries
+opencv-python>=4.5.0
+numpy>=1.19.0
+matplotlib>=3.3.0
+
+# Jupyter Notebook Support
+jupyter>=1.0.0
+notebook>=6.0.0
+ipykernel>=6.0.0
+
+# Optional: For advanced features
+# opencv-contrib-python>=4.5.0  # Uncomment for extra modules (SIFT, SURF, etc.)
+
+# Optional: For GUI trackbars in some environments
+# opencv-python-headless>=4.5.0  # Use this instead of opencv-python for servers
+
+# ================================================
+# Installation Commands:
+# ================================================
+# Basic installation:
+#   pip install -r requirements.txt
+#
+# Or install individually:
+#   pip install opencv-python numpy matplotlib jupyter
+#
+# For Anaconda users:
+#   conda install -c conda-forge opencv numpy matplotlib jupyter
+# ================================================
